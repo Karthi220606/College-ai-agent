@@ -1,0 +1,20 @@
+[
+    {
+        "assignment_no": 1,
+        "subject": "machine learning",
+        "ques": "1. Explain machine learning and its types.\n2. Write the implementation code of linear regression.",
+        "last_date": "15.01.2026"
+    },
+    {
+        "assignment_no": 3,
+        "subject": "Machine Learning",
+        "ques": "What is machine learning? What is AI?",
+        "last_date": "10.03.2027"
+    },
+    {
+        "assignment_no": 1,
+        "subject": "Deep Learning",
+        "ques": "1. What is deep learning?\n2. Explain the neural network.",
+        "last_date": "18.01.1026"
+    }
+]

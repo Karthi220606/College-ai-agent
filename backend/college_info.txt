@@ -1,0 +1,274 @@
+HICET KNOWLEDGE BASE
+Hindusthan College of Engineering and Technology (HICET), Coimbatore
+
+Instructions for the AI agent:
+- Answer only from the facts in this file.
+- If a question is not covered here, say you do not have that information and suggest contacting the college reception or student section (both in the Main Block).
+- Keep answers short, friendly and clear.
+
+------------------------------------------------------------
+SECTION 1: COLLEGE OVERVIEW
+------------------------------------------------------------
+Full name: Hindusthan College of Engineering and Technology
+Short name: HICET
+City: Coimbatore, Tamil Nadu
+Address: Pollachi Main Road, Malumichampatti, Coimbatore
+HICET is a big campus.
+Note: 4th year and final year mean the same thing.
+
+Departments offered (12):
+1. Computer Science and Engineering (CSE)
+2. Information Technology (IT)
+3. Artificial Intelligence and Machine Learning (AIML)
+4. Electronics and Instrumentation (E&I)
+5. Electronics and Communication Engineering (ECE)
+6. Electrical and Electronics Engineering (EEE)
+7. Mechanical Engineering (Mech)
+8. Civil Engineering
+9. Food Technology
+10. Biotechnology
+11. Aeronautical Engineering (Aero)
+12. Chemical Engineering
+
+------------------------------------------------------------
+SECTION 2: HOW TO REACH THE COLLEGE
+------------------------------------------------------------
+By bus: Get down at the Malumichampatti bus stop. Then walk towards the Pollachi direction along the service road. The college is on Pollachi Main Road.
+
+------------------------------------------------------------
+SECTION 3: BLOCKS AND DEPARTMENT LOCATIONS
+------------------------------------------------------------
+MAIN BLOCK contains:
+- CSE, IT, AIML, E&I and ECE department classes
+- Reception
+- Student Section
+- Principal's Office
+
+N BLOCK contains:
+- CSE and IT labs
+- Mechanical and Civil classes
+
+OPPOSITE N BLOCK contains these departments, which are separated from each other by blocks of buildings:
+- EEE
+- Aeronautical (Aero)
+- Mechanical (Mech)
+- Civil
+- Biotechnology
+- Food Technology
+
+F BLOCK contains:
+- All first year classes
+
+Quick lookup (department -> location):
+- CSE: classes in Main Block (rooms in Section 3B), labs in N Block
+- IT: classes in Main Block, labs in N Block (room numbers in Section 3A)
+- AIML: Main Block (rooms in Section 3E)
+- E&I: Main Block
+- ECE: Main Block
+- Mech: classes in N Block (rooms in Section 3C), department opposite N Block
+- Civil: classes in N Block (rooms in Section 3D), department opposite N Block
+- EEE: opposite N Block
+- Aero: opposite N Block
+- Biotechnology: opposite N Block
+- Food Technology: opposite N Block
+- Chemical Engineering: location not specified
+- First year (all branches): F Block
+- Reception: Main Block
+- Student Section: Main Block
+- Principal's Office: Main Block
+
+------------------------------------------------------------
+SECTION 3A: IT CLASSROOMS
+------------------------------------------------------------
+IT classes are held in the Main Block. Room numbers:
+- 2nd year IT A: M110
+- 2nd year IT B: M111
+- 3rd year IT A: M210
+- 3rd year IT B: M211
+- 4th year IT A: M314, M316
+Note: Room numbers for 1st year (F Block) classes are not available in this file.
+
+------------------------------------------------------------
+SECTION 3B: CSE CLASSROOMS
+------------------------------------------------------------
+CSE classes are held in the Main Block. Room numbers:
+- 2nd year CSE A: M101
+- 2nd year CSE B: M102
+- 3rd year CSE A: M200
+- 3rd year CSE B: M201
+- 3rd year CSE C: M202
+- 4th year CSE A: M300
+- 4th year CSE B: M301
+- 4th year CSE C: M302
+
+------------------------------------------------------------
+SECTION 3C: MECHANICAL CLASSROOMS
+------------------------------------------------------------
+Mechanical classes are held in N Block. Room numbers:
+- 2nd year Mech A: N301
+- 2nd year Mech B: N302
+- 3rd year Mech: N303
+
+------------------------------------------------------------
+SECTION 3D: CIVIL CLASSROOMS
+------------------------------------------------------------
+Civil classes are held in N Block. Room numbers:
+- 2nd year Civil A: N201
+- 2nd year Civil B: N202
+- 3rd year Civil A: N203
+
+------------------------------------------------------------
+SECTION 3E: AIML CLASSROOMS
+------------------------------------------------------------
+AIML classes are held in the Main Block. Room numbers:
+- 2nd year AIML: M208
+- 3rd year AIML: M209
+- 4th year (final year) AIML: M210
+
+------------------------------------------------------------
+SECTION 4: CANTEENS
+------------------------------------------------------------
+There are 7 main canteens inside the HICET campus:
+1. Shoba
+2. M.D.S
+3. Foodie
+4. No.1
+5. Grill and Chill
+6. Amma's (near the girls' hostel)
+7. Amma's (near the 2nd, 3rd and 4th year hostels)
+
+------------------------------------------------------------
+SECTION 4A: XEROX SHOPS
+------------------------------------------------------------
+There are 2 xerox shops inside the HICET campus:
+1. Swathi Xerox (near F Block)
+2. Nithya Xerox (M Block ground floor, opposite the IQAC department)
+
+------------------------------------------------------------
+SECTION 5: HOSTELS
+------------------------------------------------------------
+First year students have separate hostels:
+- Cheran Hostel
+- Cholan Hostel
+- Pandian Hostel
+
+2nd, 3rd and 4th year students stay in a common hostel, which is divided into three categories:
+- Normal
+- Deluxe
+- Ultra Deluxe
+
+------------------------------------------------------------
+SECTION 6: FEES (4TH YEAR)
+------------------------------------------------------------
+- CSE, IT and AIML: Rs. 96,000
+- All other branches (ECE, EEE, E&I, Mech, Civil, Aero, Food Technology, Biotechnology, Chemical): Rs. 76,000
+Note: Fees for years other than the 4th year are not available in this file.
+
+------------------------------------------------------------
+SECTION 7: KEY PEOPLE
+------------------------------------------------------------
+- Principal: Dr. Jaya (office in Main Block)
+- HOD of CSE: Dr. Shankar
+- Trustee: Mrs. Saraswathi
+- Owner : Mrs. Saraswathi
+- HOD of MECH: K.Siva
+- HOD of IT:SABARIGIRI RAJ
+- HOD of AIML: VIDHYA.R
+
+------------------------------------------------------------
+SECTION 8: FREQUENTLY ASKED QUESTIONS
+------------------------------------------------------------
+Q: Where is HICET located?
+A: On Pollachi Main Road, Malumichampatti, Coimbatore.
+
+Q: How do I reach HICET by bus?
+A: Get down at the Malumichampatti stop and walk towards Pollachi along the service road.
+
+Q: Where is the principal's office?
+A: In the Main Block.
+
+Q: Where is the reception or student section?
+A: In the Main Block.
+
+Q: Where are first year classes held?
+A: In F Block.
+
+Q: Where are the CSE and IT labs?
+A: In N Block.
+
+Q: Where is the AIML department?
+A: In the Main Block.
+
+Q: Where are the 2nd year IT classes?
+A: 2nd year IT A is in room M110 and IT B is in room M111, in the Main Block.
+
+Q: Where are the 4th year IT classes?
+A: 4th year IT A is in rooms M314 and M316, in the Main Block.
+
+Q: Where are the 3rd year IT classes?
+A: 3rd year IT A is in room M210 and IT B is in room M211, in the Main Block.
+
+Q: Where are the 2nd year CSE classes?
+A: 2nd year CSE A is in room M101 and CSE B is in room M102, in the Main Block.
+
+Q: Where are the 3rd year CSE classes?
+A: CSE A is in M200, CSE B in M201 and CSE C in M202, in the Main Block.
+
+Q: Where are the 4th year CSE classes?
+A: CSE A is in M300, CSE B in M301 and CSE C in M302, in the Main Block.
+
+Q: Where are the AIML classrooms?
+A: 2nd year AIML is in M208, 3rd year in M209, and 4th year (final year) in M210, all in the Main Block.
+
+Q: Who is the HOD of Mech, IT or AIML?
+A: Mech: K. Siva. IT: Sabarigiri Raj. AIML: Vidhya R.
+
+Q: Where are the Mech classrooms?
+A: 2nd year Mech A is in N301, Mech B in N302, and 3rd year Mech is in N303, all in N Block.
+
+Q: Where are the Civil classrooms?
+A: 2nd year Civil A is in N201, Civil B in N202, and 3rd year Civil A is in N203, all in N Block.
+
+Q: Where are the Mech and Civil classes?
+A: In N Block. Their departments are also opposite N Block.
+
+Q: Which departments are opposite N Block?
+A: EEE, Aero, Mech, Civil, Biotechnology and Food Technology.
+
+Q: How many canteens are there?
+A: 7 main canteens: Shoba, M.D.S, Foodie, No.1, Grill and Chill, and two Amma's canteens.
+
+Q: Where are the Amma's canteens?
+A: One is near the girls' hostel and the other is near the 2nd, 3rd and 4th year hostels.
+
+Q: Are there xerox shops in the campus?
+A: Yes, 2: Swathi Xerox near F Block, and Nithya Xerox on the M Block ground floor, opposite the IQAC department.
+
+Q: Where is Swathi Xerox?
+A: Near F Block.
+
+Q: Where is Nithya Xerox?
+A: On the ground floor of M Block, opposite the IQAC department.
+
+Q: What are the first year hostels?
+A: Cheran, Cholan and Pandian.
+
+Q: What hostel types are there for 2nd, 3rd and 4th year?
+A: Normal, Deluxe and Ultra Deluxe.
+
+Q: What is the 4th year fee for CSE, IT or AIML?
+A: Rs. 96,000.
+
+Q: What is the 4th year fee for other branches?
+A: Rs. 76,000.
+
+Q: Who is the principal?
+A: Dr. Jaya.
+
+Q: Who is the CSE HOD?
+A: Dr. Shankar.
+
+Q: Who is the trustee?
+A: Mrs. Saraswathi.
+
+END OF KNOWLEDGE BASE

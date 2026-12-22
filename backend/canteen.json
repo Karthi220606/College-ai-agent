@@ -1,0 +1,105 @@
+
+{
+  "canteens": [
+    {
+      "name": "Shoba",
+      "menu": {
+        "veg puffs": 20,
+        "egg puffs": 25,
+        "chicken puffs": 30,
+        "tea": 15,
+        "coffee": 20,
+        "pongal": 40,
+        "dosa": 40,
+        "biriyani": 100,
+        "veg biriyani": 60,
+        "tomato rice": 50,
+        "curd rice": 50,
+        "meals": 80,
+        "poori": 50
+      }
+    },
+    {
+      "name": "Foodie",
+      "menu": {
+        "veg puffs": 15,
+        "egg puffs": 20,
+        "chicken puffs": 30,
+        "tea": 10,
+        "dosa": 40,
+        "pongal": 50,
+        "poori": 50,
+        "coffee": 15,
+        "biriyani": 100,
+        "veg biriyani": 60,
+        "fried_rice": 90,
+        "fried_noodles": 90,
+        "parcel_fried_rice": 100,
+        "parcel_fried_noodles": 100,
+        "egg_samosa": 15,
+        "egg_samosa_with_tea": 20
+      }
+    },
+    {
+      "name": "M.D.S",
+      "menu": {
+        "veg puffs": 20,
+        "egg puffs": 25,
+        "chicken puffs": 30,
+        "tea": 10,
+        "coffee": 15,
+        "fried_rice": 100,
+        "fried_noodles": 100,
+        "parcel_fried_rice": 100,
+        "parcel_fried_noodles": 100
+      }
+    },
+    {
+      "name": "Ammas",
+      "menu": {
+        "fried_rice": 110,
+        "fried_noodles": 110,
+        "parcel_fried_rice": 120,
+        "parcel_fried_noodles": 120,
+        "mayonnaise": 20
+      }
+    },
+    {
+      "name": "Grill and chill",
+      "menu": {
+        "veg puffs": 15,
+        "egg puffs": 20,
+        "chicken puffs": 30,
+        "tea": 10,
+        "coffee": 15
+      }
+    },
+    {
+      "name": "N0 ! canteen",
+      "menu": {
+        "tea": 10,
+        "dosa": 40,
+        "poori": 50,
+        "coffee": 15,
+        "biriyani": 100,
+        "veg biriyani": 60,
+        "fried_rice": 90,
+        "fried_noodles": 90,
+        "parcel_fried_rice": 100,
+        "parcel_fried_noodles": 100
+      }
+    }
+  ],
+  "famous": [
+    {
+      "egg_puffs": "Shoba",
+      "shawarma": "Foodie",
+      "fried_rice": ["Foodie", "M.D.S","Ammas"],
+      "fried_noodles": ["Foodie", "M.D.S","Ammas"],
+      "pongal": "Shoba",
+      "dosa": ["N0 1 canteen", "Foodie"],
+      "sawarma":["Foodie","Ammas"],
+      "mayonnaise":"Ammas"
+    }
+  ]
+}
